@@ -33,7 +33,7 @@
 |---|---|
 | Domagoj Milić | Project Lead / Sound design |
 | Marin Prusac | Programmer / Game testing |
-| Andrej Jurišić | Programmer Game testing/ |
+| Andrej Jurišić | Programmer / Game testing |
 | Josip Šarić | Programmer / Sound design|
 | Marino Barnjak | Programmer / Game testing |
 | Leo Šmerek | Designer / Sound design|
@@ -108,3 +108,94 @@ The campaign consists of 5 to 6 linearly connected scenarios:
 - Standard Wesnoth UI is used without modifications
 - Mouse-only controls
 - Mission objectives and game status clearly displayed at all times
+
+## 5. Story and Setting
+
+### 5.1 Narrative
+
+The story follows Prince Marko, a legendary hero of Slavic folklore, who sets out on a campaign across the regions of historical Croatia together with his Jagari. Each region is plagued by a different mythological evil — from the Witch of the Republic of Dubrovnik to Baba Yaga ruling over Central Croatia.
+
+The player must liberate all regions and defeat each mythological creature to restore peace to the land.
+
+### 5.2 Player and Allies
+- Hero: Prince Marko — legendary protagonist of Slavic mythology
+- Units: Jagari — loyal player-controlled units throughout the campaign
+
+### 5.3 Regions and Enemies
+
+The campaign is divided into five regions, each with a unique main enemy and supporting units:
+
+Region | Main Enemy | Enemy Units
+-- | -- | --
+Republic of Dubrovnik | Witch | Headless Friar
+Dalmatia | Krampus | Djinn Army
+Istria | Black Man | Vampire
+Slavonia | Markulesa | Lantern Spirit
+Central Croatia | Baba Yaga | Baji
+
+### 5.4 World Setting
+
+The game takes place in a fictional but historically inspired environment, featuring diverse regional locations:
+
+- Republic of Dubrovnik — coastal city-state, dark walls and narrow streets
+- Dalmatia — rocky coastline, islands, and mountain passes
+- Istria — densely forested peninsula with ancient fortresses
+- Slavonia — flatlands, rivers, and dense vegetation
+- Central Croatia — heart of the kingdom, mountains and old forests
+
+## 6. Visual Design
+
+### 6.1 Visual Style
+- Pixel-art aesthetic consistent with the original Wesnoth style
+- Darker fantasy atmosphere with strong contrasts
+- Historically inspired environmental and equipment design
+
+### 6.2 Character Design
+
+Character | Description
+-- | --
+Prince Marko | Heroic protagonist, Slavic warrior with distinctive equipment
+Jagari | Player units — hunters and warriors in traditional style
+Witch | Dark figure with Slavic folklore elements (Dubrovnik)
+Krampus | Horned demonic creature, winter aesthetic (Dalmatia)
+Black Man | Mysterious shadow in human form (Istria)
+Markulesa | Black knight on a black horse (Slavonia)
+Baba Yaga | Old witch from Slavic mythology (Central Croatia)
+Headless Friar | Supernatural headless monk (Dubrovnik)
+Vampire | Classic Slavic vampire (Istria)
+Lantern Spirit | Ghost carrying a lantern (Slavonia)
+Djinn Army | Giant mythical soldiers (Dalmatia)
+Baji | Mystical creatures serving Baba Yaga (Central Croatia)
+
+### 6.3 Environment Design
+- Mountain and canyon terrain
+- Forest and swamp environments
+- Fortresses, cities, and rural villages
+
+## 7. Sound and Music
+
+### 7.1 Sound Effects
+- Combat and weapon clash sounds
+- Ambient sounds (wind, forest, water)
+- Magic and supernatural effects
+
+### 7.2 Music
+
+The soundtrack is ambient and orchestral, adapted to the context:
+
+- Battle music — dynamic and tense
+- Exploration music — calm, Slavic atmosphere
+- Tension music — dramatic orchestral themes
+
+## 8. Technical Overview
+
+### 8.1 Technologies
+
+- Engine: Wesnoth Engine (WML — Wesnoth Markup Language)
+- Platform: Windows, Linux
+- Version Control: Git (GitHub repository)
+- Tools: Open-source (no financial cost)
+
+### 8.2 System Requirements
+
+The project uses the standard system requirements of Battle for Wesnoth without additional specifications.
