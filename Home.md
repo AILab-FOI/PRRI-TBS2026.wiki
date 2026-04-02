@@ -199,3 +199,18 @@ The soundtrack is ambient and orchestral, adapted to the context:
 ### 8.2 System Requirements
 
 The project uses the standard system requirements of Battle for Wesnoth without additional specifications.
+
+# 9. Development Plan
+
+## 9.1 Milestones
+
+| Timeframe | Activity              |
+| --------- | --------------------- |
+| Week 2–6  | Planning and research |
+| Week 3–12 | GDD development       |
+| Week 4–8  | Prototype development |
+| Week 5–10 | Scenario creation     |
+| Week 6–11 | Implementation        |
+| Week 12   | Final release         |
+
+---
