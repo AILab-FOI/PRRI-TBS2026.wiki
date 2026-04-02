@@ -252,3 +252,41 @@ This project is developed strictly for academic purposes.
 * The game will be freely available
 
 ---
+
+# 11. Appendices
+
+## 11.1 References
+
+* Croatian medieval history
+* Slavic mythology and folklore
+* Existing Wesnoth campaigns
+* Wesnoth Markup Language (WML) documentation
+
+---
+
+## 11.2 Licenses and Assets
+
+| Asset Type     | License                             |
+| -------------- | ----------------------------------- |
+| Wesnoth Engine | GNU General Public License (GPL)    |
+| Visual assets  | Open-source / Creative Commons (CC) |
+| Sound assets   | Open-source / CC licensed           |
+
+---
+
+## 11.3 Glossary
+
+| Term     | Description                                                  |
+| -------- | ------------------------------------------------------------ |
+| WML      | Wesnoth Markup Language — scripting language used in Wesnoth |
+| Add-on   | User-created content added to the base game                  |
+| Scenario | A mission or level within a campaign                         |
+| Level-up | Unit progression to a higher level                           |
+
+---
+
+## 11.4 Change Log
+
+| Version | Date       | Description         |
+| ------- | ---------- | ------------------- |
+| v0.1    | 25.03.2026 | Initial GDD version |
