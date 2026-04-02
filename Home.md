@@ -233,3 +233,22 @@ The project uses the standard system requirements of Battle for Wesnoth without 
 | Data loss          | Cloud and local backups                                     |
 
 ---
+
+# 10. Marketing and Distribution
+
+## 10.1 Distribution and Presentation
+
+* Release on itch.io
+* Public GitHub repository
+* Presentation within the academic program
+
+---
+
+## 10.2 Monetization
+
+This project is developed strictly for academic purposes.
+
+* No monetization is planned
+* The game will be freely available
+
+---
