@@ -214,3 +214,22 @@ The project uses the standard system requirements of Battle for Wesnoth without 
 | Week 12   | Final release         |
 
 ---
+
+## 9.2 Budget
+
+* No financial costs are involved
+* The project relies entirely on open-source and free tools
+* Team members contribute voluntarily as part of an academic project
+
+---
+
+## 9.3 Risk Analysis
+
+| Risk               | Mitigation                                                  |
+| ------------------ | ----------------------------------------------------------- |
+| Development delays | Weekly team meetings and progress tracking                  |
+| Technical issues   | Use of Git version control and regular backups              |
+| Poor communication | Clearly defined communication channels and responsibilities |
+| Data loss          | Cloud and local backups                                     |
+
+---
